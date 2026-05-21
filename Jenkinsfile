@@ -12,6 +12,7 @@ ipeline {
 	stage ('Build')  {
 	    steps {
             sh "./gradlew"
+            echo "AWS_SECRET_ACCESS_KEY=abcd123456789"
             echo "pat_wnlojbalrd34r4"
             echo "asd987asda897s987Aasd987!"
             sh "gradle build"
